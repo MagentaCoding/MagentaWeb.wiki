@@ -1,4 +1,4 @@
-# MagentaWeb Project Status:
+# MagentaWeb Project Status
 In Planning
 
 *0 Days since it was in planning*
