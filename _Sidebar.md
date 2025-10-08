@@ -1,1 +1,2 @@
-Lalala
+# MagentaWeb Project Status:
+In Planning
