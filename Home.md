@@ -1,1 +1,1 @@
-Welcome to the MagentaWeb wiki!
+n;
