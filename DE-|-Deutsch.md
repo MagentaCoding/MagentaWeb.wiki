@@ -1,5 +1,5 @@
 # MagentaWeb Wiki
-Welcome to the MagentaWeb Wiki, as it (this wiki) is part of the development process, so it will exdented and updates in further time, so please wait until the development process will begin, more information you can get from the links below:
+Willkommen beim MagentaWeb Wiki. Da dieses Wiki Teil des Entwicklungsprozesses ist, wird es im Laufe der Zeit erweitert und aktualisiert. Bitte warten Sie daher, bis der Entwicklungsprozess beginnt. Weitere Informationen finden Sie unter den folgenden Links:
 
 [MagentaWeb](https://www.magentaweb.org)
 
