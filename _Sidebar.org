@@ -1,5 +1,5 @@
 # MagentaWeb Project Status
-In Planning
+MagentaHTML in development
 
 *2 Weeks and 3 Day since it was in planning*
 
