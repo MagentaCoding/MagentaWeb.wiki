@@ -1,3 +1,4 @@
 ---
 MagentaWebWiki
+
 Provided as is
