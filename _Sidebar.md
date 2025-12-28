@@ -1,11 +1,11 @@
 # MagentaWeb Project Status
 
-MagentaHTML in development
+MagentaWeb wird bis auf weiteres nicht weiter entwickelt
 
-*2 Weeks and 3 Day since it was in planning*
+MagentaWeb will not be further developed until further notice
 
-*2 Weeks and 3 Day was it in planning*
+MagentaWeb ne sera pas développé davantage jusqu'à nouvel ordre
 
-*0 Days since MagentaHTML was in development*
+MagentaWeb no seguirá desarrollándose hasta nuevo aviso
 
-*0 Days was MagentaHTML in development*
+MagentaWeb は、当面の間、開発は継続されません
