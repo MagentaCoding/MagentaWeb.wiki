@@ -27,4 +27,3 @@ La razón real de esto radica, por un lado, en la simple falta de motivación pa
 MagentaWeb は、当面の間、開発は継続されません
 
 その本当の理由は、プロジェクトを積極的に進めようというモチベーションがまったく足りないことと、ある種の、まあ、チャーミングな忘れっぽさにあるんだ。そのせいで、古き良きMagentaWebがまだ存在していることさえすっかり忘れてしまうんだ。まるで、何ヶ月も忘れていたセーターが、偶然クローゼットの中で見つかるような感じだね。
-<img width="1745" height="978" alt="Untitled" src="https://github.com/user-attachments/assets/62819181-5089-4465-941e-93f46d584599" />
