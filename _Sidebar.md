@@ -1,6 +1,6 @@
 # MagentaWeb Project Status
 
-MagentaWeb wird bis auf weiteres nicht weiter entwickelt
+MagentaWeb wird bis auf weiteres nicht weiterentwickelt
 
 MagentaWeb will not be further developed until further notice
 
